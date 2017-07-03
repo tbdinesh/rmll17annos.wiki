@@ -1,5 +1,6 @@
 A bit of context
 http://bit.ly/janastu-servelots
+(email and myhill on whiteboard)
 
 AnthillHacks
 
@@ -78,15 +79,14 @@ gallery of services
      and public cloud that seeks post-event contributions 
    BaaApp like image, audio, text waypoint collectors
 
-Workflow
+Workflow of location-hacking
 
    9 days of living on location
-   camps and using guesthouses
-   overall themes and
-      day specific themes
-   Summerschool
-      to bring tech researchers and faculty
+   tents, guesthouses, heritage structures, water bodies, forts, farms, huts..
 
+   overall themes and day specific theme as guidelines
+      http://j.mp/anthillposter1
+      "Summer School" to bring tech researchers and faculty
 
 some activity pics
 
@@ -122,4 +122,8 @@ http://anthillcontent.pantoto.org/image/20150723_090829.jpg *kitchen
 heritage structures
 http://anthillcontent.pantoto.org/image/20150722_161345.jpg
 
-3D scan
+3D scan using a video captured by a drone
+
+and then.. to bring them all together
+anthill.janastu.org
+
