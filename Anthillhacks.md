@@ -23,15 +23,19 @@ https://www.google.fr/search?q=anthillhacks&tbm=isch
 
 ----
 
-Smart-phones bring about hightech to hands of all(*)
+Smart-phones bring-about hitech to the hands of all (*)
  >>(photos of phones with rural indians and people of all ages)
+  https://www.google.fr/search?tbm=isch&sa=X&q=indian+person+with+smartphone
+  https://www.google.fr/search?tbm=isch&sa=X&q=indian+rural+person+with+smartphone
+  (follow shepherd image)
  >>phones for 3d capture, audio and photo capture and editing
  >>sensors and gps
  >>services such as <mapillary> and geotagging and imagerecognition
  >>services such as maps and 3d contours and bio-diversity markers
 
-what does a self-driving car see?
-what else does a self-driving car see?
+what does a self-driving car see? what else is there?
+
+project cowlick at j.mp/myhill
 
 What can this bring about?
  
