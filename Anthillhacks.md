@@ -1,3 +1,6 @@
+A bit of context
+http://bit.ly/janastu-servelots
+
 AnthillHacks
 
   What is an anthill
@@ -30,10 +33,10 @@ Smart-phones bring-about hitech to the hands of all (*)
   (follow shepherd image)
  >>phones for 3d capture, audio and photo capture and editing
  >>sensors and gps
- >>services such as <mapillary> and geotagging and imagerecognition
+ >>services such as <mapilary> and geotagging and image-recognition
  >>services such as maps and 3d contours and bio-diversity markers
 
-what does a self-driving car see? what else is there?
+what does a self-driving car see? what else is there? what can mapilary give?
 
 project cowlick at j.mp/myhill
 
@@ -44,17 +47,17 @@ What can this bring about?
      tagging and embedding
    culturally sensitized spaces
      my pi-server as a service
-     cowmesh and cowlick
+     <cowmesh and cowlick>
 
 How can we collect such location specific data
-and by who
-  locals and local visitors
+and by who: can we include locals and local visitors
   
-and how can this be made available for all participants
+and how can this be made available for all participants:
 barcamp and a summerschool and open to locals
    https://barcampbangalore.com/bcb/archives
 
 gallery of images
+   http:dash.swtr.us#linked-data  (eg.,tag: halekote)
    router being installed on a hut
    3d reconstructed TB building
    3d scanner at the gateway to the fort
