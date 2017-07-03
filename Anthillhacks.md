@@ -75,3 +75,26 @@ Workflow
       day specific themes
    Summerschool
       to bring tech researchers and faculty
+
+
+some activity pics
+
+setting up tents
+https://pbs.twimg.com/media/CKMQt3DUAAAkJLo.jpg
+
+interpreting maps of the area
+https://pbs.twimg.com/media/CKVnuGQVAAEU1yv.jpg *jahnavi
+https://pbs.twimg.com/media/CKVnjPtUsAAs374.jpg
+
+game by fov
+   http://anthillcontent.pantoto.org/image/20150724_120951.jpg
+
+history of devarayanadurga location
+https://www.facebook.com/anthillhacks/posts/460171654189406  *fb asks for login
+
+biodiversity
+http://anthillcontent.pantoto.org/image/20150727_082809.jpg  *atlas moth
+
+trek and talk
+http://anthillcontent.pantoto.org/image/20150720_084135.jpg *varsha and friend
+
