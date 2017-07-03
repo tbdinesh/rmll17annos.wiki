@@ -1,0 +1,62 @@
+AnthillHacks
+
+  What is an anthill
+
+  The metaphor
+
+    small hill or mound on top of the surface
+    complex and interconnected structures underthe surface
+    every location has embedded histories and cultural interpretations
+
+----
+
+Smart-phones bring about hightech to hands of all(*)
+ >>(photos of phones with rural indians and people of all ages)
+ >>phones for 3d capture, audio and photo capture and editing
+ >>sensors and gps
+ >>services such as <mapillary> and geotagging and imagerecognition
+ >>services such as maps and 3d contours and bio-diversity markers
+
+what does a self-driving car see?
+what else does a self-driving car see?
+
+What can this bring about?
+ 
+ >>spatial navigation
+   space and objects
+     tagging and embedding
+   culturally sensitized spaces
+     my pi-server as a service
+     cowmesh and cowlick
+
+How can we collect such location specific data
+and by who
+  locals and local visitors
+  
+and how can this be made available for all participants
+
+gallery of images
+   router being installed on a hut
+   3d reconstructed TB building
+   3d scanner at the gateway to the fort
+   panaroma rendering and calibration
+   itb panaroma annotation 
+   BaaApp and followsheep screens re:anthill
+  
+gallery of services
+   papad for audio tagging
+   dash for image tagging
+   3D extruded map
+   mapillary and OSM folks
+   local cloud on the wifimesh during the event
+     and public cloud that seeks post-event contributions 
+   BaaApp like image, audio, text waypoint collectors
+
+Workflow
+
+   9 days of living on location
+   camps and using guesthouses
+   overall themes and
+      day specific themes
+   Summerschool
+      to bring tech researchers and faculty
