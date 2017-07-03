@@ -1,12 +1,18 @@
 AnthillHacks
 
   What is an anthill
+  fourmili in French. Lets look at some images
+  https://searx.me/?q=fourmiliere&categories=images
 
   The metaphor
 
     small hill or mound on top of the surface
-    complex and interconnected structures underthe surface
+    complex and interconnected structures under the surface
     every location has embedded histories and cultural interpretations
+
+https://pbs.twimg.com/media/CJcIS7YUAAEa19F.png
+
+https://www.google.fr/search?q=anthillhacks&tbm=isch
 
 ----
 
@@ -45,7 +51,11 @@ gallery of images
   
 gallery of services
    papad for audio tagging
-   dash for image tagging
+   dash for image tagging and swt store
+      dash.swtr.us
+      http://thestore.swtr.in/?page=2
+      http://anthillcontent.pantoto.org/image/
+
    3D extruded map
    mapillary and OSM folks
    local cloud on the wifimesh during the event
