@@ -10,6 +10,11 @@ AnthillHacks
     complex and interconnected structures under the surface
     every location has embedded histories and cultural interpretations
 
+lang=fr
+Petite colline ou monticule sur le dessus de la surface
+Structures complexes et interconnectées sous la surface
+Chaque emplacement a des histoires et des interprétations culturelles
+
 https://pbs.twimg.com/media/CJcIS7YUAAEa19F.png
 
 https://www.google.fr/search?q=anthillhacks&tbm=isch
