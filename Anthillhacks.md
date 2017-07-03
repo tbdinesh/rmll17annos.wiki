@@ -45,6 +45,8 @@ and by who
   locals and local visitors
   
 and how can this be made available for all participants
+barcamp and a summerschool and open to locals
+   https://barcampbangalore.com/bcb/archives
 
 gallery of images
    router being installed on a hut
@@ -97,4 +99,14 @@ http://anthillcontent.pantoto.org/image/20150727_082809.jpg  *atlas moth
 
 trek and talk
 http://anthillcontent.pantoto.org/image/20150720_084135.jpg *varsha and friend
+
+artistic rendition of anthilllacks
+http://i.imgur.com/8UJTeCOr.jpg  *probir does a painting and a song patachitra style
+
+school children from the near by town
+http://anthillcontent.pantoto.org/image/IMG_8954.jpg
+
+morning after campfire late nights
+http://anthillcontent.pantoto.org/image/20150725_081838.jpg *camping area
+http://anthillcontent.pantoto.org/image/20150723_090829.jpg *kitchen
 
