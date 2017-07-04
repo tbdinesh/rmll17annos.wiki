@@ -1,4 +1,8 @@
 Intro to Web Annotation
+Annotation example: 
+http://q.likesuccess.com/71/3546777-bible-falling-apart.jpg
+Web today: 
+https://mrsbcreativewriting.files.wordpress.com/2015/09/img_2832.jpg print-page, paste, annotate, share
 
 Intro to model via examples
 
