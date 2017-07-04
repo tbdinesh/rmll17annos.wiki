@@ -10,6 +10,75 @@ Web page has media too:
 https://www.ncbs.res.in/ncbs25/sandbox/oral_history/
 
 Intro to model via examples
+https://tbdinesh.github.io/rmll17annos/puppiesannotorious.html
+
+
+    {
+     "@context": "http://www.w3.org/ns/anno.jsonld",
+     "id": "rmllannos4",
+     "type": "Annotation",
+     "bodyValue": "je ne sais quoi",
+     "target": {
+        "id": "https://tbdinesh.github.io/rmll17annos/puppiesannotorious_files/puppies.jpg#xywh=160,120,320,240",
+        "type": "Image",
+        "format": "image/jpeg"
+      }
+    }
+
+or in more detail
+
+
+    {
+      "@context": "http://www.w3.org/ns/anno.jsonld",
+      "id": "http://example.org/anno32",
+      "type": "Annotation",
+      "motivation": "commenting",
+      "creator": {
+        "id": "http://janastu.org/d0",
+        "type": "Person",
+        "name": "A. T Dinesh",
+        "nick": "tbd"
+      },
+      "created": "2017-06-01T13:00:00Z",
+      "generator": {
+        "id": "http://swtr.us/antrs1",
+        "type": "SoftwareAgent",
+        "name": "Code v2.1",
+        "homepage": "http://dash.swtr.us/"
+      },
+      "generated": "2017-06-01T14:13:28Z",
+      "stylesheet": {
+        "id": "http://janastu.org/swagger1",
+        "type": "CssStylesheet"
+      },
+      "via": "https://tbdinesh.github.io/rmll17annos/puppiesannotorious.html",
+      "body": [
+        {
+          "type": "TextualBody",
+          "role": "tagging",
+          "text": "love"
+        },
+        {
+          "type": "TextualBody",
+          "role": "describing",
+          "text": "je ne sais quoi",
+          "format": "text/plain",
+          "language": "fr",
+          }
+      ],
+      "target": {
+        "type": "SpecificResource",
+        "styleClass": "mystyle",
+        "source": "https://tbdinesh.github.io/rmll17annos/puppiesannotorious_files/puppies.jpg",
+        "selector": {
+          "type": "FragmentSelector",
+          "conformsTo": "http://www.w3.org/TR/media-frags/",
+          "value": "xywh=160,120,320,240"
+        }
+      }
+    }
+
+
 
 Building blocks 
    - annotating for self
