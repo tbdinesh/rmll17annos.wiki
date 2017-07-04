@@ -84,8 +84,11 @@ Building blocks
    - annotating for self
    - sharing an annotation as a message
    - protocol server and common repos
+        eg: dash.swtr.us 
    - public services
+        eg: hyp.is
    - domain specific public services
+        eg: mitan.in/bcp/raika
 
 Layers of annotation
    - comment like and highlight
